@@ -7,6 +7,7 @@ from pathlib import Path
 
 TEMPLATE_FILES = {
     "assets/templates/brand-brief.yaml": "content-engine-runtime/briefs/brand-brief.yaml",
+    "assets/templates/brand-brief-formulario-es.yaml": "content-engine-runtime/briefs/brand-brief-formulario-es.yaml",
     "assets/templates/content-request.md": "content-engine-runtime/templates/content-request.md",
     "assets/templates/publish-payload.json": "content-engine-runtime/publish/publish-request.json",
 }

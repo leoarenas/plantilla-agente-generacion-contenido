@@ -35,6 +35,8 @@ Optional. Leave blank if you want angles proposed first.
 - prompt only
 - no image
 - use existing asset
+- preferred format: editorial plate / 3-block framework / checklist / mini diagram
+- avoid obvious AI look unless explicitly requested
 
 ## CTA Constraints
 

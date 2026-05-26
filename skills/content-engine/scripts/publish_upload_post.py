@@ -87,10 +87,14 @@ def http_json(url: str, api_key: str, data: bytes | None = None, content_type: s
 
 def extract_section(drafts_text: str, section_name: str, next_section_name: str) -> str:
     start = drafts_text.index(section_name)
-    end = drafts_text.index(next_section_name)
-    section = drafts_text[start:end]
+    section = drafts_text[start:]
     lines = section.splitlines()[2:]
-    return normalize_text("\n".join(lines).strip())
+    collected: list[str] = []
+    for line in lines:
+        if line.startswith("## "):
+            break
+        collected.append(line)
+    return normalize_text("\n".join(collected).strip())
 
 
 def choose_user(env: dict[str, str], platform: str) -> str:
@@ -120,7 +124,11 @@ def main() -> int:
     if not image_path.exists():
         raise SystemExit(f"Image file not found: {image_path}")
 
-    title = normalize_text("Optimización Energética Inteligente")
+    raw_title = payload.get("title", "") or payload.get("headline", "")
+    if raw_title:
+        title = normalize_text(raw_title)
+    else:
+        title = normalize_text("Publicacion")
     linkedin_caption = normalize_text(payload["caption"])
     instagram_caption = extract_section(drafts_text, "## Instagram", "## Facebook")
     user = choose_user(env, args.platform)

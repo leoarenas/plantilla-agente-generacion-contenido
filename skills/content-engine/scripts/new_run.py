@@ -56,7 +56,7 @@ def main() -> int:
     )
     write_if_missing(
         run_dir / "drafts.md",
-        "# Drafts\n\n## LinkedIn\n\n## X\n\n## Instagram\n\n## YouTube Shorts\n\n## TikTok\n",
+        "# Drafts\n\n## LinkedIn\n\n## X\n\n## Instagram\n\n## Facebook\n\n## YouTube Shorts\n\n## TikTok\n",
     )
     write_if_missing(
         run_dir / "review.md",

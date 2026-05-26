@@ -1,0 +1,60 @@
+nombre_de_marca: ""
+nombre_del_referente: ""
+posicionamiento_en_una_frase: ""
+
+audiencia:
+  publico_principal: ""
+  rol_del_cliente_o_contacto: ""
+  industria_o_rubro: ""
+  tamano_de_empresa_o_tipo_de_cliente: ""
+
+problemas_que_resolvemos:
+  - ""
+
+diferenciales:
+  - ""
+
+convicciones_fuertes:
+  - ""
+
+tono_y_voz:
+  adjetivos_del_tono:
+    - ""
+    - ""
+    - ""
+  cosas_que_no_quiero_transmitir:
+    - ""
+
+temas:
+  temas_principales:
+    - ""
+  temas_que_no_quiero_tocar:
+    - ""
+
+prueba_y_casos_reales:
+  casos:
+    - titulo_del_caso: ""
+      problema_inicial: ""
+      resultado_logrado: ""
+
+llamado_a_la_accion:
+  principal: ""
+  secundario: ""
+
+canales:
+  redes_activas_hoy:
+    - LinkedIn
+  redes_prioritarias:
+    - LinkedIn
+
+direccion_visual:
+  estilo_visual: ""
+  colores_de_marca:
+    - ""
+  elementos_visuales_recurrentes:
+    - ""
+
+notas_adicionales: ""
+
+ajustes_editoriales_futuros:
+  - ""
